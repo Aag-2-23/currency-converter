@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Converter</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="Converter">
+        <h1>Currency Converter</h1>
+        <input type="text" placeholder="Enter amount">
+        <div class="country">
+            <div class="select">
+                <p>From :</p>
+                <img src="https://flagsapi.com/US/flat/64.png" alt="US">
+                <select class="from">
+                    <!-- <option value="IN">IN</option>
+                    <option value="US" selected>US</option>
+                    <option value="UA">UK</option> -->
+                </select>
+            </div>
+            <i class="fa-solid fa-arrow-right-arrow-left"></i>
+            <div class="select">
+                <p>To :</p>
+                <img src="https://flagsapi.com/IN/flat/64.png" alt="IN">
+                <select class="to">
+                    <!-- <option value="IN" selected>IN</option>
+                    <option value="US">US</option>
+                    <option value="UA">UK</option> -->
+                </select>
+            </div> 
+        </div>
+        <div>
+            <p class="msg">
+                1 USD = 80INR;
+            </p>
+        </div>
+        <div class="submit">
+            <button>Enter</button>
+        </div>
+    </div>
+    <script src="currency.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
